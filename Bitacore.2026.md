@@ -192,3 +192,40 @@ Taller clustering
 
 [RmarkDown](https://github.com/adigenova//DCBI1302/clob/main/code/clustering2.Rmd)
 [html](https://github.com/adigenova//DCBI1302/clob/main/code/clustering2.html)
+
+
+## 26/11/2026
+
+Nextflow I
+
+### slides 
+
+[slides 1](https://github.com/adigenova/DCBI1302/blob/main/class/PMD_nextflow_17102022.pdf)
+
+## 01/12/2026
+
+Nextflow II
+
+
+### slides
+
+[slides 1](https://github.com/adigenova/DCBI1302/blob/main/class/PMD_nextflow_17102022.pdf)
+
+## 03/12/2026
+
+Procesos e Hilos
+
+### Slides
+
+[slides 1](https://github.com/adigenova/DCBI1302/blob/main/class/PMD-W2-C01-threadsI.pdf)
+
+## 04/12/2026
+
+Procesos e Hilos II
+
+### Slides
+
+[slides 1](https://github.com/adigenova/DCBI1302/blob/main/class/PMD-W2-C01-threadsI.pdf)
+
+
+
